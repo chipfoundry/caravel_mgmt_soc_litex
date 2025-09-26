@@ -113,9 +113,9 @@ void UART_sendInt(int data){
  for (int i = 0; i < 8; i++) {
         // Extract the current 4-bit chunk
         int chunk = (data >> (i * 4)); 
-        if (chunk == 0) {
-            break;
-        }
+        // if (chunk == 0) {
+        //    break;
+        // }
         chunk = chunk & 0x0F;
         char ch; 
         if (chunk >= 0 && chunk <= 9) {
