@@ -30,7 +30,7 @@ void isr(void)
 //    asm volatile ("srai x0, x0, 7");
 
    reg_la1_data = 0xa;
-   reg_la0_data = 0x20000;
+// reg_la0_data = 0x20000;
    flag = 1;
 
 //	if(irqs & (1 << TIMER0_INTERRUPT)) {
