@@ -42,7 +42,9 @@
 -v $(CARAVEL_PATH)/gl/caravel.v 		     
 -v $(CARAVEL_PATH)/gl/caravan.v 
 #-v $(CARAVEL_PATH)/gl/caravel_core.v 
--v $(CARAVEL_PATH)/gl/caravan_core.v 
+#-v $(CARAVEL_PATH)/gl/caravan_core.v 
+-v $(CARAVEL_PATH)/gl/caravan_signal_routing.v 
+-v $(CARAVEL_PATH)/gl/empty_macro_1.v 
 
 ###########################################################
 ## These blocks are manually designed 		
